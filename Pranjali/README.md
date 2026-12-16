@@ -1,4 +1,5 @@
 Robodive 2026-27
+
 Hey everyone,
 
 I hope you have gone through the Week 1 and Week 2 resources properly. If you haven't yet, make sure to at least learn the basics of Git—it will be really useful for you going forward.
