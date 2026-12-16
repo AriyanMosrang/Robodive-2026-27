@@ -6,7 +6,7 @@ I hope you have gone through the Week 1 and Week 2 resources properly. If you ha
 
 From now on, all your submissions will go on this repository. Here is how to submit:
 
-1)Fork this repository to your own GitHub account.
+1.Fork this repository to your own GitHub account.
 
 2) Make a folder of your name as FIRSTNAME_LASTNAME_ROLLNO.
 3) Add your work inside your folder with title YOURNAME_ROLLNO_ASSIGNMENTNO.
