@@ -1,1 +1,32 @@
-i was a bit late sry TwT
+I was a bit late sry TwT
+
+Robotics Club IIT Kanpur - RoboDive Week 2 Assignment
+Software: Autodesk Fusion 360
+
+Designs:
+1. Design1_Cable_Organizer.f3d
+- Compact cable organizer within the 10 cm cube limit with 3D-printable wall thickness and dual-sided keyhole cable slots.
+
+2. Design2_Assembly.f3d
+- Two-piece hinge/link joint mechanism with a Revolute joint and motion limits (0 to 120 degrees).
+
+
+
+Fusion 360 Tools Used:
+- Sketch (Rectangle, Circle)
+- Extrude (Join / Cut)
+- Fillet
+- Shell
+- Rectangular Pattern
+- Construct Midplane
+- Mirror
+- Ground to Parent
+- Revolute Joint & Edit Joint Limits
+- Animate Joint
+
+Files Included:
+- Design1_Cable_Organizer.f3d
+- Design2_Assembly.f3d
+- Screenshots of both designs
+- Joint motion animation video
+- README.tx
